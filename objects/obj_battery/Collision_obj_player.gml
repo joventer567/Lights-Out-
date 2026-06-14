@@ -1,0 +1,1 @@
+audio_play_sound(snd_battery, 1, false);
